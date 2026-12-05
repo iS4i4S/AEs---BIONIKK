@@ -1,6 +1,6 @@
 # AEs---BIONIKK
 Code for reproducing analysis on the paper "Functional states of tertiary lymphoid structures determine response to immune checkpoint inhibitors and immune-related toxicity in metastatic clear cell renal cell carcinoma"
-![alt text](https://github.com/iS4i4S/AEs---BIONIKK/blob/main/Graphical_abstract.png "Graphical Abstract")
+![alt text](https://github.com/iS4i4S/AEs---BIONIKK/blob/main/graphical_abstract_BIONIKK_v2.png "Graphical Abstract")
 
 ## Abstract
 Background: Biomarkers capable of predicting both therapeutic benefit and adverse events (AEs) remain an unmet need in metastatic clear cell renal cell carcinoma (ccRCC). While tertiary lymphoid structures (TLS) have emerged as predictors of response to immune checkpoint inhibitors (ICIs), the relationship between TLS functionality, antitumor immunity and treatment-associated toxicity remains poorly understood.
